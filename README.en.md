@@ -122,4 +122,4 @@ Chen, D. (2012). *Online Retail II* [Dataset]. UCI Machine Learning Repository. 
 
 ---
 
-**Contact:** Your Name · [LinkedIn](https://www.linkedin.com/in/rasimataberksahin)
+**Contact:** Rasim Ataberk ŞAHİN · [LinkedIn](https://www.linkedin.com/in/rasimataberksahin)
