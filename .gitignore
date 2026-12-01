@@ -1,0 +1,8 @@
+# Veri dosyaları GitHub'a yüklenmez (büyük ve lisanslı)
+data/*
+!data/README.md
+
+# Jupyter ve Python geçici dosyaları
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
